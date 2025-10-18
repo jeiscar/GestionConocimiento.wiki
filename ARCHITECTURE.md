@@ -5,16 +5,14 @@ Aplicación **Angular** con componentes desacoplados y un servicio central para 
 
 ## Estructura general del proyecto
 src/
-├─ app/
-│ ├─ components/
-│ │ ├─ data-table/ # Lista y filtro de criptomonedas
-│ │ └─ detalle/ # Vista de detalle por símbolo
-│ ├─ services/
-│ │ └─ data.service.ts # Peticiones HTTP y estado (símbolo seleccionado)
-│ ├─ app.routes.ts # Definición de rutas
-│ └─ app.component.{ts,html,css}
-├─ assets/
-└─ main.ts
+├── app/
+│   ├── components/
+│   │   ├── data-table/
+│   │   └── detalle/
+│   ├── services/
+│   └── app.routes.ts
+├── assets/
+└── main.ts
 
 
 ## Flujo de datos (simplificado)
