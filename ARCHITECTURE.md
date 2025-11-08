@@ -4,6 +4,7 @@
 Aplicación **Angular** con componentes desacoplados y un servicio central para acceder a la API de criptomonedas. Se prioriza simplicidad, mantenibilidad y una navegación clara entre **lista** → **detalle**.
 
 ## Estructura general del proyecto
+```
 src/
 ├─ app/
 │ ├─ components/
@@ -15,6 +16,7 @@ src/
 │ └─ app.component.{ts,html,css}
 ├─ assets/
 └─ main.ts
+```
 
 
 ## Flujo de datos (simplificado)
