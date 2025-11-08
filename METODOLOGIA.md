@@ -38,8 +38,7 @@ graph TD
   D -->|Hotfix| E[Hotfix/*]
   E -->|Merge a Develop| B
   E -->|Merge a Main| D
-<html>
-<body>
+
 <!--StartFragment--><html><head></head><body>
 Rama | Pruebas ejecutadas | Resultado esperado
 -- | -- | --
@@ -47,7 +46,6 @@ develop | Unit tests + Linter | Sin errores
 qa | Integration + E2E | Build exitoso
 main | Regression + Tag release | Versión estable
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+<!--EndFragment-->
+
 
