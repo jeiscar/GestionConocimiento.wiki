@@ -26,6 +26,34 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 
 * Hotfix desde main: corrección urgente, merge a main y develop.
 
+<html>
+<body>
+<!--StartFragment--><h2 data-start="1605" data-end="1634">✍️ Convenciones de Commits</h2>
+<p data-start="1636" data-end="1720">Se utiliza el formato <strong data-start="1658" data-end="1672">imperativo</strong> siguiendo las reglas de <em data-start="1697" data-end="1719">Conventional Commits</em>:</p>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Tipo | Descripción
+-- | --
+feat: | Nueva funcionalidad
+fix: | Corrección de error
+docs: | Cambios en documentación
+refactor: | Mejora del código sin cambiar funcionalidad
+perf: | Optimización de rendimiento
+build: | Cambios en la configuración de compilación o dependencias
+ci: | Cambios en la configuración de CI/CD
+style: | Cambios de formato o estilo (espacios, comas, etc.)
+test: | Añadir o modificar pruebas
+
+</div></div><!--EndFragment-->
+</body>
+</html>
+
+
+
+
+
+
+
+
 # 🧱 Procedimientos Operativos
 
 🔧 1. Desarrollo de nuevas funcionalidades
