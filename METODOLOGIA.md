@@ -43,15 +43,6 @@ style: | Cambios de formato o estilo (espacios, comas, etc.)
 test: | Añadir o modificar pruebas
 
 </div></div><!--EndFragment-->
-</body>
-
-
-
-
-
-
-
-
 
 # 🧱 Procedimientos Operativos
 
