@@ -42,7 +42,18 @@ ci: | Cambios en la configuración de CI/CD
 style: | Cambios de formato o estilo (espacios, comas, etc.)
 test: | Añadir o modificar pruebas
 
-tipo(scope)?: mensaje breve
+
+🧩 Versionado Semántico (SemVer)
+El proyecto sigue las reglas del <strong data-start="2337" data-end="2361">versionado semántico</strong>, 
+permitiendo identificar el impacto de cada versión.</p>
+<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+Tipo | Descripción | Ejemplo
+-- | -- | --
+MAJOR | Cambios incompatibles | v2.0.0
+MINOR | Funcionalidades nuevas (compatibles) | v1.1.0
+PATCH | Correcciones menores o de bugs | v1.0.1
+
+</div></div><!--EndFragment-->
 
 
 # 🧱 Procedimientos Operativos
