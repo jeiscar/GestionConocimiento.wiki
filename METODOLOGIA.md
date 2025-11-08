@@ -151,7 +151,7 @@ graph TD
   E -->|Merge a Develop| B
   E -->|Merge a Main| D
 
-
+#########################
 
 # 🧭 Recomendaciones y Gestión de Riesgos
 * Activar protecciones de rama en main, qa y develop.
