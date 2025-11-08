@@ -53,7 +53,6 @@ MAJOR | Cambios incompatibles | v2.0.0
 MINOR | Funcionalidades nuevas (compatibles) | v1.1.0
 PATCH | Correcciones menores o de bugs | v1.0.1
 
-</div></div><!--EndFragment-->
 
 
 # 🧱 Procedimientos Operativos
