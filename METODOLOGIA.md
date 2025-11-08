@@ -42,6 +42,7 @@ ci: | Cambios en la configuración de CI/CD
 style: | Cambios de formato o estilo (espacios, comas, etc.)
 test: | Añadir o modificar pruebas
 
+tipo(scope)?: mensaje breve
 
 
 # 🧱 Procedimientos Operativos
