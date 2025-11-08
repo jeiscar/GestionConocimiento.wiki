@@ -16,6 +16,15 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 | `feature/*` | 🟦 Azul | Una por cada nueva funcionalidad |
 | `hotfix/*` | 🟪 Morado | Corrección crítica en producción |
 
+# Pasos principales:
+
+* Feature → Develop: integración de nuevas funcionalidades (merge --no-ff).
+
+* Develop → QA: pruebas de integración y E2E.
+
+* QA → Main: release con etiquetado de versión (tag vX.Y.Z).
+
+* Hotfix desde main: corrección urgente, merge a main y develop.
 
 # 🧱 Procedimientos Operativos
 
@@ -38,18 +47,21 @@ git merge --no-ff feature/<slug>
 git branch -d feature/<slug>
 
 🧪 2. Preparar ambiente QA
+
 git checkout develop && git pull
 git checkout qa || git checkout -b qa
 git merge --no-ff develop
 git push origin qa
 
 📦 3. Publicar en Main (Release + Tag)
+
 git checkout main
 git merge --no-ff qa
 git tag -a vX.Y.Z -m "Versión estable"
 git push origin main --tags
 
 🩹 4. Hotfix en producción
+
 git checkout main
 git checkout -b hotfix/vX.Y.Z+1
 
@@ -57,7 +69,6 @@ git checkout -b hotfix/vX.Y.Z+1
 
 git checkout main && git merge --no-ff hotfix/...
 git checkout develop && git merge --no-ff hotfix/...
-
 
 ## 🧱 Descripción visual (Mermaid)
 
