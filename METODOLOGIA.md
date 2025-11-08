@@ -17,10 +17,6 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 | `hotfix/*` | 🟪 Morado | Corrección crítica en producción |
 
 
-
-
-
-
 # 🧱 Procedimientos Operativos
 
 🔧 1. Desarrollo de nuevas funcionalidades
