@@ -16,6 +16,18 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 | `feature/*` | 🟦 Azul | Una por cada nueva funcionalidad |
 | `hotfix/*` | 🟪 Morado | Corrección crítica en producción |
 
+Pasos principales:
+
+Feature → Develop: integración de nuevas funcionalidades (merge --no-ff).
+
+Develop → QA: pruebas de integración y E2E.
+
+QA → Main: release con etiquetado de versión (tag vX.Y.Z).
+
+Hotfix desde main: corrección urgente, merge a main y develop.
+
+
+
 🧱 Procedimientos Operativos
 🔧 1. Desarrollo de nuevas funcionalidades
 
