@@ -22,6 +22,14 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 3. **QA → Main:** release con etiquetado (`tag vX.Y.Z`).
 4. **Hotfix:** corrección crítica desde main, merge hacia main y develop.
 
+git checkout main
+git checkout -b hotfix/vX.Y.Z+1
+
+# Corregir el error...
+
+git checkout main && git merge --no-ff hotfix/...
+git checkout develop && git merge --no-ff hotfix/...
+
 
 
 
