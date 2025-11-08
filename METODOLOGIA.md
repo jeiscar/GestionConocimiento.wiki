@@ -48,14 +48,18 @@ test: | Añadir o modificar pruebas
 El proyecto sigue las reglas del versersionado semántico permitiendo identificar el impacto de cada versión.
 
 
+<html>
+<body>
 <!--StartFragment--><html><head></head><body>
-Tipo | Descripción | 
+Tipo | Descripción | Ejemplo
 -- | -- | --
 MAJOR | Cambios incompatibles | v2.0.0
 MINOR | Funcionalidades nuevas (compatibles) | v1.1.0
 PATCH | Correcciones menores o de bugs | v1.0.1
 
 </body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
