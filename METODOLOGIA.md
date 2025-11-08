@@ -18,13 +18,13 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 
 Pasos principales:
 
-> * 1. # Feature → Develop: integración de nuevas funcionalidades (merge --no-ff).
+# # > * 1. # Feature → Develop: integración de nuevas funcionalidades (merge --no-ff).
 
-> * 1. # Develop → QA: pruebas de integración y E2E.
+# # > * 1. # Develop → QA: pruebas de integración y E2E.
 
-> * 1. # QA → Main: release con etiquetado de versión (tag vX.Y.Z).
+# # > * 1. # QA → Main: release con etiquetado de versión (tag vX.Y.Z).
 
-> * 1. # Hotfix desde main: corrección urgente, merge a main y develop.
+# # > * 1. # Hotfix desde main: corrección urgente, merge a main y develop.
 
 
 
