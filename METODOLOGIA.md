@@ -16,10 +16,18 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 | `feature/*` | 🟦 Azul | Una por cada nueva funcionalidad |
 | `hotfix/*` | 🟪 Morado | Corrección crítica en producción |
 
-Procedimientos Operativos
+🧱 Procedimientos Operativos
 🔧 1. Desarrollo de nuevas funcionalidades
+
+Procedimientos Operativos
 git checkout develop
 git checkout -b feature/<slug>
+
+# Desarrollo y pruebas...
+
+git checkout develop
+git merge --no-ff feature/<slug>
+git branch -d feature/<slug>
 
 # Desarrollo y pruebas...
 
