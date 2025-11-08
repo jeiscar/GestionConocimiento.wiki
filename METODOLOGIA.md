@@ -58,6 +58,24 @@ PATCH | Correcciones menores o de bugs | v1.0.1
 
 </body></html><!--EndFragment-->
 
+# 🧠 Gobernanza de Pull Requests (PRs) con OPA
+
+Las políticas de control de calidad se definen en código mediante Rego (policy/pr.rego).
+Durante el pipeline, OPA evalúa criterios como:
+
+Etiquetas (labels) correctas.
+
+Estado de pruebas (tests OK).
+
+Aprobaciones requeridas (según la rama).
+
+<!--StartFragment--><html><head></head><body>
+Flujo | Condiciones
+-- | --
+dev → qa | label: ready-for-qa, tests OK, ≥2 aprobaciones
+qa → main | label: qa-approved, tests OK, ≥1 aprobación
+
+</body></html><!--EndFragment-->
 
 
 
