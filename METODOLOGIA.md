@@ -43,10 +43,10 @@ style: | Cambios de formato o estilo (espacios, comas, etc.)
 test: | Añadir o modificar pruebas
 
 
-🧩 Versionado Semántico (SemVer)
-El proyecto sigue las reglas del <strong data-start="2337" data-end="2361">versionado semántico</strong>, 
-permitiendo identificar el impacto de cada versión.</p>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
+# 🧩 Versionado Semántico
+
+El proyecto sigue las reglas del versersionado semántico permitiendo identificar el impacto de cada versión.
+
 Tipo | Descripción | Ejemplo
 -- | -- | --
 MAJOR | Cambios incompatibles | v2.0.0
