@@ -140,18 +140,6 @@ git checkout -b hotfix/vX.Y.Z+1
 git checkout main && git merge --no-ff hotfix/...
 git checkout develop && git merge --no-ff hotfix/...
 
-## 🧱 Descripción visual (Mermaid)
-
-```mermaid
-graph TD
-  A[Feature/*] -->|Merge --no-ff| B[Develop]
-  B -->|Integración + Pruebas E2E| C[QA]
-  C -->|Release + Tag vX.Y.Z| D[Main]
-  D -->|Hotfix| E[Hotfix/*]
-  E -->|Merge a Develop| B
-  E -->|Merge a Main| D
-
-#########################
 
 # 🧭 Recomendaciones y Gestión de Riesgos
 * Activar protecciones de rama en main, qa y develop.
@@ -173,3 +161,15 @@ graph TD
 # 📘 Resultado esperado:
 
 Una metodología de desarrollo robusta, auditable y colaborativa, que garantiza entregas seguras, controladas y alineadas con estándares de calidad profesional.
+
+## 🧱 Descripción visual (Mermaid)
+
+```mermaid
+graph TD
+  A[Feature/*] -->|Merge --no-ff| B[Develop]
+  B -->|Integración + Pruebas E2E| C[QA]
+  C -->|Release + Tag vX.Y.Z| D[Main]
+  D -->|Hotfix| E[Hotfix/*]
+  E -->|Merge a Develop| B
+  E -->|Merge a Main| D
+
