@@ -135,12 +135,6 @@ git push origin main --tags
 git checkout main
 git checkout -b hotfix/vX.Y.Z+1
 
-# Corregir el error...
-
-git checkout main && git merge --no-ff hotfix/...
-git checkout develop && git merge --no-ff hotfix/...
-
-
 # 🧭 Recomendaciones y Gestión de Riesgos
 * Activar protecciones de rama en main, qa y develop.
 
