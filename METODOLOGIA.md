@@ -49,7 +49,7 @@ El proyecto sigue las reglas del versersionado semántico permitiendo identifica
 
 
 <!--StartFragment--><html><head></head><body>
-Tipo | Descripción | Ejemplo
+Tipo | Descripción | 
 -- | -- | --
 MAJOR | Cambios incompatibles | v2.0.0
 MINOR | Funcionalidades nuevas (compatibles) | v1.1.0
