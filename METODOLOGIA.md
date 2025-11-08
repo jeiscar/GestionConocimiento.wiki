@@ -27,7 +27,8 @@ Su objetivo principal es garantizar **transparencia, calidad y trazabilidad** en
 * Hotfix desde main: corrección urgente, merge a main y develop.
 
 
- data-start="1605" data-end="1634">✍️ Convenciones de Commits</h2>
+# ✍️ Convenciones de Commits
+
 <!--StartFragment--><html><head></head><body>
 Tipo | Descripción
 -- | --
