@@ -77,8 +77,24 @@ qa → main | label: qa-approved, tests OK, ≥1 aprobación
 
 </body></html><!--EndFragment-->
 
+⚠️ Si no cumple la política OPA, el merge se bloquea automáticamente, garantizando estándares uniformes y evitando fusiones prematuras.
 
+🚀 CI/CD por Rama
 
+<!--StartFragment--><html><head></head><body>
+Rama | Acciones automáticas
+-- | --
+develop | Build + Unit tests + Lint
+qa | Build + Integration / E2E + Artefacto
+main | Build + Full tests + Release + Tag
+
+</body></html><!--EndFragment-->
+
+ Protecciones activas:
+
+> branch protection rules
+
+> status checks obligatorios
 
 # 🧱 Procedimientos Operativos
 
