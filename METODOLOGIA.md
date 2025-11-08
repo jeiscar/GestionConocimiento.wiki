@@ -151,5 +151,23 @@ graph TD
   E -->|Merge a Develop| B
   E -->|Merge a Main| D
 
+# 🧭 Recomendaciones y Gestión de Riesgos
+* Activar protecciones de rama en main, qa y develop.
 
+* Exigir status checks y aprobaciones mínimas antes del merge.
 
+* Mantener develop y main sincronizadas tras cada release/hotfix.
+
+* Automatizar el versionado, tagging y notas de release.
+
+* Enfocar las revisiones de código en:
+
+* Seguridad
+
+* Mantenibilidad
+
+* Cobertura de tests
+
+# 📘 Resultado esperado:
+
+Una metodología de desarrollo robusta, auditable y colaborativa, que garantiza entregas seguras, controladas y alineadas con estándares de calidad profesional.
